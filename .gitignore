@@ -1,0 +1,8 @@
+# Local / tooling
+.specstory/
+.cursorindexingignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
